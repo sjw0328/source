@@ -1,13 +1,37 @@
-# OMEGA X
+<img src="https://raw.githubusercontent.com/sjw0328/source/main/docs/banner.svg" width="100%" alt="OMEGA X. Windows responsiveness tool.">
 
+<div align="center">
+
+**Windows 반응 속도 최적화 도구**
+
+만든 사람 [Juwon Seo (서주원)](https://github.com/sjw0328) · [사용 안내서](docs/USER_GUIDE.md) · [기여](CONTRIBUTING.md) · [보안](SECURITY.md)
+
+[![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-111111?style=flat-square)](https://github.com/sjw0328/source#요구-사항)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-111111?style=flat-square)](https://www.python.org/)
+[![License](https://img.shields.io/badge/License-GPL--3.0-111111?style=flat-square)](https://github.com/sjw0328/source/blob/main/LICENSE)
 [![OpenSSF Baseline](https://www.bestpractices.dev/projects/15412/baseline)](https://www.bestpractices.dev/projects/15412)
+[![Email](https://img.shields.io/badge/Email-seodes105%40gmail.com-111111?style=flat-square)](mailto:seodes105@gmail.com)
 
-Windows 반응 속도 최적화 도구. 지금 쓰는 앱에 CPU·디스크 우선순위를 몰아주고, 백그라운드 앱은 절전 모드(EcoQoS)·메모리 우선순위 하향으로 뒤로 미룹니다. 대부분의 변경은 기능을 끄거나 앱을 종료할 때 되돌리도록 만들어져 있습니다(예외는 아래 "주의" 참고).
+</div>
+
+지금 쓰는 앱에 CPU·디스크 우선순위를 몰아주고, 백그라운드 앱은 절전 모드(EcoQoS)·메모리 우선순위 하향으로 뒤로 미룹니다. 대부분의 변경은 기능을 끄거나 앱을 종료할 때 되돌리도록 만들어져 있습니다(예외는 아래 "주의" 참고).
 
 A Windows responsiveness tool. It prioritises the app you are using and eases off background apps (EcoQoS, lower memory priority). Most changes are designed to be reverted when you turn the feature off or exit (exceptions below).
 
 - 화면의 수치는 이 PC에서 측정한 값이며, 정확성이나 성능 향상을 보장하지 않습니다.
 - 개발자는 데이터를 수집하는 서버를 운영하지 않습니다. 앱은 업데이트를 확인·다운로드할 때 GitHub에 접속하며, 이 과정에서 GitHub에 전달되는 정보(IP 주소, 앱 버전이 담긴 User-Agent 등)는 GitHub의 정책을 따릅니다.
+
+## 부스트 모드
+
+<table>
+<tr>
+<th width="250" align="left">모드</th>
+<th width="500" align="left">하는 일</th>
+<th width="250" align="left">관리자 권한</th>
+</tr>
+<tr><td><b>안전 부스트</b></td><td>지금 쓰는 앱 우선, 안 쓰는 앱 CPU·전력 절약, 메모리 부족 시 가볍게 정리</td><td>없어도 됨</td></tr>
+<tr><td><b>최대 부스트</b></td><td>위 내용 + 쓰는 앱 종류 감지 후 맞춤 조정, 디스크·소리 우선 처리, 고성능 전원 계획</td><td>권장</td></tr>
+</table>
 
 ## 요구 사항
 
@@ -26,7 +50,9 @@ python dsafg.py
 
 기능별 사용법: [docs/USER_GUIDE.md](docs/USER_GUIDE.md)
 
-## 빌드 (PyInstaller)
+<details>
+<summary><b>빌드 (PyInstaller)</b></summary>
+<br>
 
 ```
 pip install pyinstaller
@@ -40,6 +66,8 @@ dist\OMEGA_X.exe --selftest=result.txt;<version.txt의 버전>
 ```
 
 `result.txt` 첫 줄이 `OK` 면 정상입니다.
+
+</details>
 
 ## 주의
 
